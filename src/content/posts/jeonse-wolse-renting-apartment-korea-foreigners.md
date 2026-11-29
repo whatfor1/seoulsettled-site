@@ -66,6 +66,8 @@ The same portal, citing the [HUG Safe Lump-sum Deposit Lease Portal](https://www
 
 On signing day, before the final payment, look at the register again to confirm nothing changed and the previous tenant has moved out.
 
+If you're bringing a dog or cat into the lease, get the landlord's pet policy in writing before you sign — Korean leases set their own pet rules building by building, and some ban pets outright regardless of what a verbal conversation implied. See my [guide to clearing a pet through Korean quarantine](/bring-pet-dog-cat-korea-quarantine-foreigners/) if the pet itself is still in transit.
+
 Jun’s tip: ask the agent to send you the register copy and the contract text a day early, then run both through a translation app. A rushed reading at the agency desk is where mistakes happen.
 
 ## After you sign: the three steps that protect your deposit

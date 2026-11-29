@@ -108,6 +108,6 @@ Don’t panic, but don’t wait. A fine may be imposed once the deadline passes,
 
 ## Next up and your turn
 
-Once your address is sorted, here's [how to pay your utility bills and set up home internet](/pay-utility-bills-internet-setup-korea-foreigners/) in Korea without speaking Korean.
+Once your address is sorted, here's [how to pay your utility bills and set up home internet](/pay-utility-bills-internet-setup-korea-foreigners/) in Korea without speaking Korean. If a dog or cat is moving in with you, my [pet-import quarantine guide](/bring-pet-dog-cat-korea-quarantine-foreigners/) covers the microchip and rabies-antibody paperwork it needs before it ever reaches your new address.
 
 *Your address on file gets checked again when you extend your stay or change visa status, so handle this report before either of those applications, not after. I checked the 15-day window and the 1,000,000-won fine figure against Study in Korea's official guide and the Hanam City page in November 2026.*
