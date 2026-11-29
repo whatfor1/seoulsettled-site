@@ -18,7 +18,7 @@ hero:
 keyFact:
   label: "Ownership transfer deadline"
   value: "15 days from the purchase date (자동차관리법 제12조)"
-sourcesCheckedOn: 2026-11-02
+sourcesCheckedOn: 2026-11-29
 draft: false
 ---
 
@@ -26,7 +26,7 @@ Found a used car you want and wondering whether your Alien Registration Card is 
 
 ## Yes, you can own and register a car on your ARC
 
-Both halves of car ownership in Korea run on your Alien Registration Card instead of a 주민등록등본 (resident registration copy). The national vehicle-registration portal, [자동차365 (car365.go.kr)](https://www.car365.go.kr/ccpt/cvlcpt/guid/detailGuidance.do?cvlcptCd=4&_menuId=M610101005), lists "외국인" (foreigner) as a supported owner type for both new registration and ownership-transfer filings, and a district office's own transfer-registration guide confirms the document a foreign buyer brings in place of a resident registration copy is simply the ARC itself — see [Gwanak-gu's transfer registration page](https://www.gwanak.go.kr/site/gwanak/08/10802010200002016051206.jsp). Nothing about nationality changes the process from here; everything below applies the same way whether the buyer is Korean or not.
+Both halves of car ownership in Korea run on your Alien Registration Card instead of a 주민등록등본 (resident registration copy). The national vehicle-registration portal, [자동차365 (car365.go.kr)](https://www.car365.go.kr/ccpt/cvlcpt/guid/detailGuidance.do?cvlcptCd=4&_menuId=M610101005), lists "외국인" (foreigner) as a supported owner type for both new registration and ownership-transfer filings. For exactly what a foreign buyer brings in place of a resident registration copy, [gov.kr's official transfer-registration procedure page](https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=15000000370) spells it out by name: "외국인등록증, 외국인등록사실증명 또는 여권(여권 사본에 한함) 중 하나" — your Alien Registration Card, a certificate of alien registration fact, or a passport copy, any one of the three. Nothing about nationality changes the process from here; everything below applies the same way whether the buyer is Korean or not.
 
 ## Before you sign: check the car's registration ledger
 
@@ -37,15 +37,15 @@ Every registered car has a 자동차등록원부 (vehicle registration ledger) w
   <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Seoul_Gwangjin-gu_Office.JPG" rel="nofollow noopener">안우석, CC0, via Wikimedia Commons</a></figcaption>
 </figure>
 
-Also worth knowing before you sign: if an insurer ever declared the car a total loss (전손), easylaw.go.kr's own guide to transfer registration states the registration office will only accept the transfer once that car has passed a 수리검사 (repair inspection) — a car with hidden total-loss history can get stuck in registration limbo until that's done.
+Also worth knowing before you sign: if an insurer ever declared the car a total loss (전손), [자동차관리법 제12조 제6항](https://www.lawmeca.com/24922-보험회사가-전손-처리한-자동차를-수리검사-없이이전등록신청/) requires the registration office to only accept the transfer once that car has passed a 수리검사 (repair inspection) under Article 43 — a car with hidden total-loss history can get stuck in registration limbo until that's done.
 
 ## Insurance comes first, not after
 
-This is the part people get backward. Korea's compulsory liability insurance (책임보험) has to exist before the registration office will touch your paperwork, and it has to be in the buyer's own name as the insured party — being added as a driver on someone else's policy doesn't count. Both [자동차365's guidance](https://www.car365.go.kr/ccpt/cvlcpt/guid/detailGuidance.do?cvlcptCd=4&_menuId=M610101005) and Gwanak-gu's transfer page state it plainly: the registration application requires a 의무보험가입증명서 (compulsory insurance certificate) attached, and "반드시 양수인이 피보험자로 가입하여야 합니다" — the buyer, not a co-signer, has to be the insured. Buy the policy first, then go file the transfer.
+This is the part people get backward. Korea's compulsory liability insurance (책임보험) has to exist before the registration office will touch your paperwork. [자동차365's guidance](https://www.car365.go.kr/ccpt/cvlcpt/guid/detailGuidance.do?cvlcptCd=4&_menuId=M610101005) states it plainly: "의무보험은 신청전 반드시 가입하여야 하며 보험가입사실이 확인되어야 신청이 가능합니다" — the mandatory insurance certificate has to be in place and verified before the office will even take your application, not added afterward. Being added as a driver on someone else's policy isn't the same as holding the policy yourself — if your insurer asks whose name the policy needs to be in for the registration filing to clear, confirm with them directly, since that detail sits with the insurer's own underwriting rather than a single line I could pin to an official registration-process page. Buy the policy first, then go file the transfer.
 
 ## Filing the transfer: documents, deadline, fees
 
-For a used car bought from another private owner, [자동차관리법 제12조](https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=675&ccfNo=1&cciNo=2&cnpClsNo=3) sets the filing deadline at **15 days** from the purchase date (20 days for a car received as a gift, 6 months from the end of the month of death for an inheritance). The buyer brings:
+For a used car bought from another private owner, [자동차관리법 제12조](https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=15000000370) requires the buyer to file an ownership-transfer application, and the enforcement decree under that article, [자동차등록령 제26조](https://www.gwanak.go.kr/site/gwanak/08/10802010200002016051206.jsp), sets the actual deadline at **15 days** from the purchase date (20 days for a car received as a gift, 6 months from the end of the month of death for an inheritance). The buyer brings:
 
 <ul class="checklist">
   <li>Transfer registration application (이전등록신청서)</li>
@@ -56,7 +56,7 @@ For a used car bought from another private owner, [자동차관리법 제12조](
   <li>ARC in place of a resident registration copy, for a foreign buyer</li>
 </ul>
 
-Gwanak-gu's office lists the processing fees as a 1,000 won local revenue stamp (1,500 won if you file in a different region from where the car is based), a 3,000 won national revenue stamp, and a new license plate running 7,500 to 21,700 won depending on type. On top of that comes acquisition tax (취득세): a standard non-commercial passenger car is taxed at **7%** of the purchase price, a compact 경차 at **4%**, and non-commercial cargo or van-type vehicles at **5%**, per [easylaw.go.kr's tax guide](https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=675&ccfNo=1&cciNo=1&cnpClsNo=2) and confirmed on Gwanak-gu's own fee table. General acquisitions get a 60-day window to file and pay this tax under [지방세법 제20조](https://www.gov.kr/portal/service/serviceInfo/PTR000051732), but a car is the exception the gov.kr guide calls out by name: you have to pay the acquisition tax before the registration office will register the car at all, which in practice means it's due inside the same 15-day window, not the general 60.
+Gwanak-gu's office lists the processing fees as a 1,000 won local revenue stamp (1,500 won if you file in a different region from where the car is based), a 3,000 won national revenue stamp, and a new license plate — 7,500 won for a standard plate, 9,000 won for a large-vehicle plate, 21,000 won for a film-type plate, or 21,700 won for an electric-vehicle plate. On top of that comes acquisition tax (취득세): [지방세법 제12조](https://casenote.kr/법령/지방세법/제12조) sets a standard non-commercial passenger car at **7%** of the purchase price, a compact 경차 at **4%**, and non-commercial cargo or van-type vehicles at **5%**. General acquisitions get a 60-day window to file and pay this tax under [지방세법 제20조](https://www.gov.kr/portal/service/serviceInfo/PTR000051732), but a car is the exception the gov.kr guide calls out by name: you have to pay the acquisition tax before the registration office will register the car at all, which in practice means it's due inside the same 15-day window, not the general 60.
 
 <figure class="fig">
   <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Downtown_Seoul_along_Jongno_Street_in_2020.jpg" alt="Traffic on a downtown Seoul street in 2020" loading="lazy" decoding="async" />
@@ -73,7 +73,7 @@ A dealer selling you a brand-new car hands you a 임시운행허가 (temporary d
 
 **The seller won't hand over documents, or has disappeared.** If the buyer doesn't file the transfer, Article 12(4) lets the seller file it instead, using their own personal-seal certificate marked for vehicle sale — a protection for sellers against a buyer who never finishes the paperwork, but it also means the process doesn't simply stall forever on one side's silence.
 
-**The transfer application gets rejected.** Easylaw.go.kr's own guide lists two concrete grounds: the application contains false information, or (for a car an insurer wrote off as a total loss) it hasn't passed the required repair inspection yet. Both are fixable — correct the paperwork, or get the inspection done — rather than dead ends.
+**The transfer application gets rejected.** The two concrete grounds that come up in practice: the application contains false information, or (for a car an insurer wrote off as a total loss) it hasn't passed the 수리검사 required under 제12조 제6항 yet. Both are fixable — correct the paperwork, or get the inspection done — rather than dead ends.
 
 **You bought the car without checking the registration ledger first and found a lien after the fact.** This is the one failure mode that's hard to undo after signing, which is exactly why the free online ledger lookup above is worth doing before you pay, not after.
 
@@ -85,11 +85,11 @@ A dealer selling you a brand-new car hands you a 임시운행허가 (temporary d
   <li>Buy compulsory insurance in your own name before you file anything</li>
   <li>File the transfer within 15 days of the purchase date, with your ARC, the transfer certificate, and the insurance certificate</li>
   <li>Pay the acquisition tax (7% passenger, 4% compact, 5% cargo/van) before or at registration, not on the general 60-day schedule</li>
-  <li>Budget 1,000–1,500 won in revenue stamps, 3,000 won in national stamp duty, and 7,500–21,700 won for plates</li>
+  <li>Budget 1,000–1,500 won in revenue stamps, 3,000 won in national stamp duty, and 7,500–21,700 won for plates depending on type (standard/large/film/electric)</li>
 </ul>
 
 ## What's next on Seoul Settled
 
 Owning the car is one requirement; legally driving it is another. If you haven't sorted out a Korean license yet, our [guide to exchanging a foreign license](/driving-in-korea-foreigners-license-exchange/) or [getting one from scratch](/korean-drivers-license-from-scratch-foreigners/) covers that separately — the registration office checks your ARC and your insurance, not your license, but the Road Traffic Act still requires one before you drive. Paying for insurance, tax stamps, and plates generally means moving money through a Korean account, so if you don't have one yet, start with our [bank account guide](/open-bank-account-korea-foreigner/). And if your ARC itself needs a fresh address on file before any of this — say, you just moved — our [15-day address-change guide](/report-address-change-korea-arc-15-days/) walks through that separate deadline. If you're ever actually in an accident, our [guide to reporting duties and insurance claims](/car-accident-korea-insurance-claim-foreigners/) covers what the law requires at the scene and what your insurance pays out.
 
-Every figure above — the 15-day deadline, the fee table, the tax rates, the 10-day temporary permit — was checked directly against easylaw.go.kr, 자동차365 (car365.go.kr), Gwanak-gu's and Gimpo city's official vehicle-registration pages, and gov.kr's acquisition-tax guidance on November 2, 2026. One thing I couldn't pin down from an official source: whether you need an existing Korean or international driving license on file to buy the insurance policy itself, separate from registering the car. If an insurer asks you for one at that step, that's a requirement coming from the insurer's underwriting, not from a rule I could confirm in the registration process described here.
+Every figure above — the 15-day deadline, the fee table, the tax rates, the 10-day temporary permit — was checked directly against gov.kr's official transfer-registration and acquisition-tax procedure pages, 자동차365 (car365.go.kr), a static mirror of 지방세법 제12조, and Gwanak-gu's and Gimpo city's official vehicle-registration pages on November 29, 2026. Two things I couldn't pin down from an official source: whether you need an existing Korean or international driving license on file to buy the insurance policy itself, separate from registering the car — if an insurer asks for one at that step, that's underwriting, not a registration rule; and whether the buyer specifically, rather than any named policyholder, has to be the insured party, since the clearest page I could fetch on this only confirmed that a compulsory insurance certificate must exist and be verified before filing, not whose name it has to carry.
