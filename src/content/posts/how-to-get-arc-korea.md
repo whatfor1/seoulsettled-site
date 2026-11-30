@@ -21,7 +21,7 @@ hero:
   alt: "The arrivals hall at Incheon International Airport — the 90-day clock starts here"
   credit: "AirportTerminalGuy, CC BY 4.0, via Wikimedia Commons"
   creditUrl: "https://commons.wikimedia.org/wiki/File:ICN_T2_arrival.jpg"
-sourcesCheckedOn: 2026-11-09
+sourcesCheckedOn: 2026-11-30
 ---
 
 The stamp in your passport starts a 90-day countdown the moment it's pressed at immigration, whether or not anyone tells you so. Miss it, and the Immigration Act doesn't treat it as a paperwork slip — unregistered foreigners face up to a 10,000,000 KRW fine or up to 1 year in prison, plus possible deportation. Register on time, and almost everything else in Korean life (bank account, phone plan, lease) gets easier with the card in hand.
@@ -111,8 +111,8 @@ How long does it take? The official sources give slightly different numbers: the
 You can receive the card **in person** at the office where you applied **or by mail**, per the Seoul guidebook. If you choose mail, double-check the address on your form; a typo here means a second trip.
 
 <figure class="fig">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Passport_documents_desk_%28Unsplash%29.jpg/1920px-Passport_documents_desk_%28Unsplash%29.jpg" alt="Passport and documents laid out on a desk" loading="lazy" decoding="async" />
-  <figcaption>Photo: <a href="https://commons.wikimedia.org/w/index.php?curid=61806677" rel="nofollow noopener">Alex Robert alexrobert, CC0, via Wikimedia Commons</a></figcaption>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Korea_Post_Jangan-dong_Post_Office.jpg/1280px-Korea_Post_Jangan-dong_Post_Office.jpg" alt="A Korea Post office building in Seoul — one of the two ways to receive your finished ARC" loading="lazy" decoding="async" />
+  <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Korea_Post_Jangan-dong_Post_Office.jpg" rel="nofollow noopener">Zhou Guanhuai, CC0, via Wikimedia Commons</a></figcaption>
 </figure>
 
 ## After you get your card: three things to remember
