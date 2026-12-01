@@ -18,7 +18,7 @@ hero:
 keyFact:
   label: "Electricity late fee if you miss the due date"
   value: "1.5% added to the bill, 2.5% total after 2 months"
-sourcesCheckedOn: 2026-11-07
+sourcesCheckedOn: 2026-12-01
 draft: false
 ---
 
@@ -26,7 +26,7 @@ Four different companies bill you for one apartment: KEPCO for electricity, a re
 
 ## Electricity: KEPCO, and a late fee that compounds in two steps
 
-Korea Electric Power Corporation (KEPCO, 한국전력공사) is the only electricity provider in the country, so there's no choice to make here, only paperwork. New service is set up at [KEPCO's customer center](https://www.kepco.co.kr/home/customer/online/consultation/guide.do) online, through the 한전ON app, by phone at 123, or at a branch; you'll need ID (your ARC, [registered within 90 days of arrival](/how-to-get-arc-korea/), works fine) and a copy of your lease, and setup itself costs 0 won. Your bill is a basic charge plus a usage charge, and by law it also carries a 전력산업기반기금 (Electric Power Industry Fund) surcharge of 2.7% on top, per the Ministry of Justice's [easylaw.go.kr guide to household electricity rates](https://www.easylaw.go.kr/CSP/CnpClsMainBtr.laf?popMenu=ov&csmSeq=1008&ccfNo=2&cciNo=1&cnpClsNo=1).
+Korea Electric Power Corporation (KEPCO, 한국전력공사) is the only electricity provider in the country, so there's no choice to make here, only paperwork. New service is set up at [한전ON](https://online.kepco.co.kr/) online, through the 한전ON app, by phone at 123, or at a branch; you'll need ID (your ARC, [registered within 90 days of arrival](/how-to-get-arc-korea/), works fine) and a copy of your lease, and setup itself costs 0 won. Your bill is a basic charge plus a usage charge, and by law it also carries a 전력산업기반기금 (Electric Power Industry Fund) surcharge of 2.7% on top, per the Ministry of Justice's [easylaw.go.kr guide to household electricity rates](https://www.easylaw.go.kr/CSP/CnpClsMainBtr.laf?popMenu=ov&csmSeq=1008&ccfNo=2&cciNo=1&cnpClsNo=1).
 
 Miss the due date and KEPCO adds a 가산금 (late surcharge) automatically: 1.5% on top of the unpaid amount once you're a month overdue, rising to 2.5% total if you're still unpaid after two months, confirmed directly on [KEPCO's own billing page](https://home.kepco.co.kr/kepco/front/html/CY/E/D/CYEDHP00102.html). The same page lists the fix: enroll in automatic bank transfer and KEPCO takes 1% off your bill every month, capped at 1,000 won, which is a small discount but it also means you can't forget to pay. Credit card autopay doesn't qualify for that 1% discount — only direct bank transfer does.
 
@@ -86,4 +86,4 @@ If you're disputing a bill you think is wrong — a reading that looks too high,
 
 This is the utilities guide promised at the end of the [address-change guide](/report-address-change-korea-arc-15-days/) — if you haven't registered your new address within 15 days of moving yet, do that first, since several of the account names above get checked against it. If you're still deciding on a neighborhood or lease type, the [jeonse and wolse guide](/jeonse-wolse-renting-apartment-korea-foreigners/) covers what's negotiable before you sign. And if a bank account is the thing standing between you and getting internet installed, start with [opening a bank account as a foreigner](/open-bank-account-korea-foreigner/).
 
-Every fee and deadline above came from the company that actually charges it — KEPCO, Seoul City Gas, KT, and Korea's own policy news service — and I checked each source again on November 7, 2026: the 2.7% power-fund surcharge, KEPCO's 1.5%/2.5% late-surcharge tiers, the gas company's 2%-a-month late fee, KT's document lists, and the 2023 contract-penalty reform dates were all unchanged. None of those four companies coordinate with each other, and none of them will tell you what the other three charge, so this page is the only place that puts all four side by side.
+Every fee and deadline above came from the company that actually charges it — KEPCO, Seoul City Gas, KT, and Korea's own policy news service — and I checked each source again on December 1, 2026: the 2.7% power-fund surcharge, KEPCO's 1.5%/2.5% late-surcharge tiers, the gas company's 2%-a-month late fee, KT's document lists, and the 2023 contract-penalty reform dates were all unchanged. None of those four companies coordinate with each other, and none of them will tell you what the other three charge, so this page is the only place that puts all four side by side.
