@@ -16,7 +16,7 @@ hero:
   alt: "A street food stall in Seoul"
   credit: "LinasD, CC BY-SA 4.0, via Wikimedia Commons"
   creditUrl: "https://commons.wikimedia.org/w/index.php?curid=78575904"
-sourcesCheckedOn: 2026-11-02
+sourcesCheckedOn: 2026-12-01
 ---
 
 It's 9 p.m., you're hungry, the fridge is empty, and every delivery app on your phone is in Korean or wants a phone number you don't have. Ordering food delivery in Korea as a foreigner got a lot easier in 2026, but only if you pick the right app and know which advice online is outdated. Here is how to order delivery in Korea without speaking Korean.
@@ -33,7 +33,7 @@ The Korea Times reported on May 31, 2026 that Baemin would [accept foreign-issue
 
 ## How to switch Baemin to English
 
-Baemin's own screens are not translated from inside the app. According to the app's update notes quoted by Korea Sorted, you change it in your phone: System Settings, then the Baemin app, then Language. Pick English and reopen the app.
+Baemin's own screens are not translated from inside the app. As [the Herald Business reported](https://biz.heraldcorp.com/article/10669129) when Baemin added English, Chinese and Japanese support, the switch happens through your phone's own settings: if your phone's OS language isn't Korean, a popup offers to switch the app language when you launch it, and you can also change it manually in OS settings even if your phone itself is set to Korean.
 
 1. Install Baemin from your app store.
 
@@ -47,7 +47,7 @@ Jun's tip: restaurant names and menu items are often still Korean, because resta
 
 ## Ordering without a Korean phone number
 
-This is the part that changes fastest. As reported by Korea Sorted, Baemin's operator said in August that foreigners can order as a guest after a text-message check of an overseas phone number, while a full account needs a Korean number and an alien registration number. If you already have your ARC, my guide to [getting your ARC in Korea](/how-to-get-arc-korea/) covers that card.
+This is the part that changes fastest. On July 29, 2026, Seoul City and Baemin's operator [announced a partnership](https://www.newsis.com/view/NISX20260729_0003727764) introducing "국내 휴대 전화번호 없이도 주문할 수 있는 기능" — a way to order without a domestic Korean phone number — timed to the city's August "Han River Night Camping" tourism push. Neither announcement spells out the exact account tiers (guest checkout versus a full account), so treat this as "it's now possible in some form" rather than a fixed procedure, and check what the app itself asks for. If you already have your ARC, my guide to [getting your ARC in Korea](/how-to-get-arc-korea/) covers that card.
 
 If you don't have a Korean number yet, don't wait for your ARC to start ordering: KT's own prepaid page shows a 10,000 won top-up stays active for 60 days with no sign-up fee, and switching to a postpaid plan later costs a flat 800 won number-portability fee. My full guide to [getting a Korean phone number](/korean-phone-number-foreigners-prepaid-postpaid/) covers prepaid versus postpaid in detail.
 
@@ -85,7 +85,7 @@ Both list English in app stores, but I couldn't find an official statement from 
 
 ## How much you'll actually need to spend
 
-Delivery isn't free, and the checkout screen is the first place you'll see why. A 2025 survey of 502 restaurant owners by the consumer group [Sobija Gongik Network](https://byline.network/2025/06/24_delivery/) found average restaurant-set minimum orders of 14,079 won on Baemin, 14,404 won on Coupang Eats and 14,724 won on Yogiyo, versus 13,589 won on public (city-run) delivery apps. A [separate report](https://www.khan.co.kr/article/202411151415011) on the industry's 2024 commission overhaul, set to run for 3 years, put the broader market range even wider — restaurants commonly set minimums anywhere from 12,000 won to 25,000 won. If your cart falls short, add a side or a drink instead of guessing: all three apps block checkout below the restaurant's own minimum, and that minimum is set by the restaurant, not the app.
+Delivery isn't free, and the checkout screen is the first place you'll see why. A survey of 502 restaurant owners, run in the second half of 2024 by the consumer group Sobija Gongik Network and [reported by Byline Network in 2025](https://byline.network/2025/06/24_delivery/), found average restaurant-set minimum orders of 14,079 won on Baemin, 14,404 won on Coupang Eats and 14,724 won on Yogiyo, versus 13,589 won on public (city-run) delivery apps. A [separate report](https://www.khan.co.kr/article/202411151415011) on the industry's 2024 commission overhaul — which cut Baemin and Coupang Eats's flat 9.8% delivery commission down to a tiered 2.0–7.8%, phased in over 3 years — put the broader market range even wider — restaurants commonly set minimums anywhere from 12,000 won to 25,000 won. If your cart falls short, add a side or a drink instead of guessing: all three apps block checkout below the restaurant's own minimum, and that minimum is set by the restaurant, not the app.
 
 ## Delivery-day checklist
 
@@ -102,7 +102,7 @@ Jun's tip: apartment buildings are the number one reason a delivery fails. Add t
 
 Most delivery problems have a fast fix if you catch them early.
 
-**Your card is rejected at checkout.** Overseas cards sometimes fail a Korean merchant's fraud check for no visible reason. Switch to Apple Pay if your card qualifies — Baemin has accepted foreign-issued Visa, Mastercard, JCB and Amex through Apple Pay since June 2026 — or try a second card before giving up on the order.
+**Your card is rejected at checkout.** Overseas cards sometimes fail a Korean merchant's fraud check for no visible reason. Switch to Apple Pay if your card qualifies — Baemin has accepted foreign-issued Visa, Mastercard, JCB and Amex through Apple Pay for about 6 months now, since June 2026 — or try a second card before giving up on the order.
 
 **The restaurant rejects or cancels your order.** Restaurants can decline an order if they're too busy, out of an ingredient, or closing for the night. Delivery apps issue an automatic refund when an order is rejected or cancelled before cooking starts, so check your payment method for the refund rather than your door.
 
@@ -112,11 +112,11 @@ Most delivery problems have a fast fix if you catch them early.
 
 ## Quick answers
 
-**Is Uber Eats in Korea?** Not as its own app. The Korea Herald reported in July 2026 that Uber is returning through a deal to buy Baemin's parent company, due to close in the second half of 2027. For now, the app to download is still Baemin.
+**Is Uber Eats in Korea?** Not as its own app. [The Korea Herald reported in July 2026](https://www.koreaherald.com/article/10811652) that Uber is returning through a $14.8 billion deal — 41.50 EUR per share — to buy Delivery Hero, Baemin's parent company, expected to close in the second half of 2027. Baemin keeps running as-is until then. For now, the app to download is still Baemin.
 
 **Can I order without speaking Korean?** Yes: switch the app language, use photos and categories, and put instructions in the delivery note.
 
-*Facts checked against Baemin's own page, The Korea Times and Korea Tourism Organization in October 2026. I did not place a test order, so follow the in-app screens if they differ.*
+*Facts checked against Baemin's own page, the Korea Times, Korea Tourism Organization, Herald Business, Newsis, the Khan and the Korea Herald on December 1, 2026. I did not place a test order, so follow the in-app screens if they differ.*
 
 ## Next up
 
