@@ -19,7 +19,7 @@ hero:
   alt: "Apartment buildings in Nowon-gu, Seoul"
   credit: "Ox1997cow, CC BY-SA 3.0, via Wikimedia Commons"
   creditUrl: "https://commons.wikimedia.org/w/index.php?curid=121586717"
-sourcesCheckedOn: 2026-11-04
+sourcesCheckedOn: 2026-12-04
 ---
 
 Moving apartments in Korea and forgetting the address report is one of the easiest ways for a foreigner to pick up a fine. Here is how to report a change of address in Korea, step by step, and what to bring so you only go once.
@@ -110,4 +110,4 @@ Don’t panic, but don’t wait. A fine may be imposed once the deadline passes,
 
 Once your address is sorted, here's [how to pay your utility bills and set up home internet](/pay-utility-bills-internet-setup-korea-foreigners/) in Korea without speaking Korean. If a dog or cat is moving in with you, my [pet-import quarantine guide](/bring-pet-dog-cat-korea-quarantine-foreigners/) covers the microchip and rabies-antibody paperwork it needs before it ever reaches your new address.
 
-*Your address on file gets checked again when you extend your stay or change visa status, so handle this report before either of those applications, not after. I checked the 15-day window and the 1,000,000-won fine figure against Study in Korea's official guide and the Hanam City page in November 2026.*
+*Your address on file gets checked again when you extend your stay or change visa status, so handle this report before either of those applications, not after. I re-checked the 15-day window and the 1,000,000-won fine figure against Study in Korea's official guide and the Hanam City page in December 2026 — both still state the same numbers.*
