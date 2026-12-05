@@ -17,7 +17,7 @@ hero:
 keyFact:
   label: "Real-residency requirement for foreigners buying housing in Seoul/Gyeonggi/Incheon"
   value: "2 years, starting within 4 months of permit approval"
-sourcesCheckedOn: 2026-11-04
+sourcesCheckedOn: 2026-12-05
 draft: false
 ---
 
@@ -104,4 +104,4 @@ Everything above runs under the Real Estate Transaction Reporting Act and applie
 
 If you're renting rather than buying, the [jeonse vs. wolse guide](/jeonse-wolse-renting-apartment-korea-foreigners/) covers the deposit system this one doesn't touch at all. Either way, purchase funds and permit fees have to move through a Korean account — see [opening a Korean bank account](/open-bank-account-korea-foreigner/) if you haven't yet, and the [send-money-abroad guide](/send-money-abroad-korea-foreigners/) if the money is coming from — or eventually going back to — outside Korea. Every filing above assumes you already have a current [Alien Registration Card](/how-to-get-arc-korea/), since it's the ID the acquisition report, the permit application, and the bank's own paperwork all ask for.
 
-Every figure above came from the Real Estate Transaction Reporting Act as summarized on easylaw.go.kr, a district office's own civil-service listing, gov.kr's civil-service system, and the Ministry of Land, Infrastructure and Transport's own announcements on korea.kr, checked November 4, 2026. The one number I'm deliberately not giving you is the foreign-exchange-report fine for non-resident buyers — secondary sources disagree on it, and I'd rather send you to your bank's FX desk or the Bank of Korea than print a figure I couldn't confirm on an official page.
+Every figure above came from the Real Estate Transaction Reporting Act as summarized on easylaw.go.kr, a district office's own civil-service listing, gov.kr's civil-service system, and the Ministry of Land, Infrastructure and Transport's own announcements on korea.kr, re-checked December 5, 2026 — all of it still matches, including the district-level transaction drops, which the Ministry's own one-year renewal confirms again (Gangnam's three districts and Yongsan down 49%, Seocho alone down 73%). The one number I'm deliberately not giving you is the foreign-exchange-report fine for non-resident buyers — secondary sources disagree on it, and I'd rather send you to your bank's FX desk or the Bank of Korea than print a figure I couldn't confirm on an official page.
