@@ -16,7 +16,7 @@ hero:
   alt: "A Seoul Metro station platform"
   credit: "LERK, CC BY-SA 4.0, via Wikimedia Commons"
   creditUrl: "https://commons.wikimedia.org/w/index.php?curid=78728770"
-sourcesCheckedOn: 2026-11-05
+sourcesCheckedOn: 2026-12-06
 ---
 
 If you searched for the Seoul Climate Card and found guides telling you to load 62,000 won for unlimited rides, those guides are out of date. The Climate Card was replaced on September 1, 2026, and the new setup is a bit confusing. This guide explains how the **Seoul transit card for foreigners** works now: what changed, what to buy, and how to get your refund.
@@ -103,4 +103,4 @@ The name changed, but the idea is simple: ride with a registered card, and Seoul
 
 Next up: [how to send money abroad from Korea](/send-money-abroad-korea-foreigners/) without getting hit by bad exchange rates.
 
-*Checked against official Seoul Metropolitan Government pages in October 2026. Rules change, so confirm on the official site before you act.*
+*Re-checked against official Seoul Metropolitan Government pages and Tmoney's foreigner guide in December 2026 — the refund rates, the address-verification fix, the short-term pass prices, and the postpaid card's shrunken coverage area all still match. Rules change, so confirm on the official site before you act.*
