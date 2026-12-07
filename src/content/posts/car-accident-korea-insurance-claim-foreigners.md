@@ -17,7 +17,7 @@ hero:
 keyFact:
   label: "Fine for not reporting a property-damage accident to police"
   value: "Up to 300,000 won or detention; leaving the scene without helping the injured is up to 5 years or 15,000,000 won"
-sourcesCheckedOn: 2026-11-05
+sourcesCheckedOn: 2026-12-07
 draft: false
 ---
 
@@ -136,4 +136,4 @@ Separately from the police report, you also have a duty to your own insurer. [Ar
 
 This assumes you already own and insured the car — see our [guide to buying and registering a car in Korea](/buy-car-korea-foreigners-registration-insurance/) for that step, including the compulsory insurance you need in place before you can register. You'll also need a valid license to be driving legally in the first place: our guides to [exchanging a foreign license](/driving-in-korea-foreigners-license-exchange/) and [getting a Korean license from scratch](/korean-drivers-license-from-scratch-foreigners/) cover both paths. And since medical bills from an accident run through the same system either way, our [national health insurance guide](/korea-national-health-insurance-foreigners-cost/) covers what that system pays for and what it doesn't.
 
-Every figure above came from the Road Traffic Act and the Act on the Aggravated Punishment of Specific Crimes as quoted on casenote.kr, the Act on Special Cases Concerning the Settlement of Traffic Accidents on the same site, the Financial Services Commission's own insurance-cap page, 자동차손해배상진흥원's government guarantee program page, and KNIA's fault-dispute portal, checked November 5, 2026. One number I'm not giving you is how property-only damage disputes (as opposed to injury) get resolved through the dispute committee specifically — the committee's own figures above are for the process in general, and property-only fault splits are common enough that if yours is one, ask your insurer whether the same committee handles it or a different internal process does.
+Every figure above came from the Road Traffic Act and the Act on the Aggravated Punishment of Specific Crimes as quoted on casenote.kr, the Act on Special Cases Concerning the Settlement of Traffic Accidents on the same site, the Financial Services Commission's own insurance-cap page, 자동차손해배상진흥원's government guarantee program page, and KNIA's fault-dispute portal, re-checked December 7, 2026 — every penalty, cap, and deadline above still matches, down to the 66.9-day average across the dispute committee's three tiers. One number I'm not giving you is how property-only damage disputes (as opposed to injury) get resolved through the dispute committee specifically — the committee's own figures above are for the process in general, and property-only fault splits are common enough that if yours is one, ask your insurer whether the same committee handles it or a different internal process does.
