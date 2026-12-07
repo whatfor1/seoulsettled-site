@@ -16,7 +16,7 @@ hero:
   alt: "An apartment complex in Daechi-dong, Seoul"
   credit: "kallerna, CC BY-SA 4.0, via Wikimedia Commons"
   creditUrl: "https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg"
-sourcesCheckedOn: 2026-11-17
+sourcesCheckedOn: 2026-12-07
 ---
 
 You found a nice place in Seoul, and the listing says "전세" or "월세" with a deposit that looks like a typo. Nobody warned you that renting an apartment in Korea works nothing like renting back home. Here is how jeonse and wolse work, and what to check before you hand over any money.
@@ -46,8 +46,8 @@ That is why your ARC and your address report are not just admin chores. If you h
 The same portal, citing the [HUG Safe Lump-sum Deposit Lease Portal](https://www.khug.or.kr/jeonse)'s fraud-prevention list, names the key checks before signing:
 
 <figure class="fig">
-  <img src="https://images.unsplash.com/photo-1651836173242-7018b32762b7?w=1200&q=80&auto=format&fit=crop" alt="Apartment blocks across Seoul with mountains behind" loading="lazy" decoding="async" />
-  <figcaption>Photo: <a href="https://unsplash.com/@nlee02" rel="nofollow noopener">NK Lee on Unsplash</a></figcaption>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Inwangsan_IPark_%28cropped%29.jpg/1280px-Inwangsan_IPark_%28cropped%29.jpg" alt="I'Park apartment towers in Seoul with Mount Inwang rising behind them" loading="lazy" decoding="async" />
+  <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Inwangsan_IPark_(cropped).jpg" rel="nofollow noopener">MonasteryInwang, CC BY-SA 4.0, via Wikimedia Commons</a></figcaption>
 </figure>
 
 - Make sure the deposit is appropriate relative to the market price of the home.
