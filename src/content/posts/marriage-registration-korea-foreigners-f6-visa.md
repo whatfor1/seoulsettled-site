@@ -17,7 +17,7 @@ hero:
 keyFact:
   label: "Marriage report deadline if married abroad"
   value: "3 months, or a fine up to 50,000 won"
-sourcesCheckedOn: 2026-11-09
+sourcesCheckedOn: 2026-12-14
 draft: false
 ---
 
@@ -51,7 +51,7 @@ Article 122 of the same Act sets the penalty for missing a registration deadline
 
 ## The F-6 visa: the income test most people don't know about
 
-Once the marriage is on record, a foreign spouse still outside Korea applies for the F-6 visa at a Korean embassy or consulate in their home country. The part that catches people off guard is the Korean sponsor's income requirement. The [Korean Consulate General in Shanghai's own 2026 guidance](https://overseas.mofa.go.kr/ch-ko/brd/m_20652/view.do?seq=5) publishes the household-income table that Justice Ministry notice sets for sponsors:
+Once the marriage is on record, a foreign spouse still outside Korea applies for the F-6 visa at a Korean embassy or consulate in their home country. The part that catches people off guard is the Korean sponsor's income requirement. The [Embassy of the Republic of Korea in Switzerland's own 2026 guidance](https://overseas.mofa.go.kr/ch-ko/brd/m_20652/view.do?seq=5) publishes the household-income table that Justice Ministry notice sets for sponsors — the same nationwide figures apply no matter which mission's page you're reading:
 
 <ul class="checklist">
   <li>2-person household (sponsor and spouse alone): 25,195,752 won a year</li>
@@ -68,7 +68,7 @@ Fees and processing times vary mission by mission, the same way the apostille pr
 
 ## The mandatory class some nationalities have to take first
 
-For a specific list of nationalities, the visa office won't process the F-6 application at all until the Korean sponsor completes the **국제결혼 안내프로그램** (International Marriage Guidance Program). Korea's own government-news portal [confirms the rule](https://m.korea.kr/briefing/pressReleaseView.do?2018-06-02=&newsId=155758288&pageIndex=3526&repCode=&repCodeType=&srchWord=&startDate=2008-02-29): mandatory since **March 7, 2011**, for Korean nationals inviting a spouse from China, Vietnam, the Philippines, Cambodia, Mongolia, Uzbekistan, or Thailand. The program covers the spouse's home-country culture and etiquette, the F-6 visa procedure itself, and — a section added specifically — education on spousal rights and preventing domestic violence.
+For a specific list of nationalities, the visa office won't process the F-6 application at all until the Korean sponsor completes the **국제결혼 안내프로그램** (International Marriage Guidance Program). Korea's own government-news portal [confirms the rule](https://www.korea.kr/briefing/pressReleaseView.do?newsId=155758288): mandatory since **March 7, 2011**, for Korean nationals inviting a spouse from China, Vietnam, the Philippines, Cambodia, Mongolia, Uzbekistan, or Thailand. The program covers the spouse's home-country culture and etiquette, the F-6 visa procedure itself, and — a section added specifically — education on spousal rights and preventing domestic violence.
 
 Exemptions exist: couples who can show they lived together for **45 days or more** outside Korea, or that the foreign spouse was already registered and living in Korea for **91 days or more** while the relationship was documented, don't have to attend. Humanitarian cases, including pregnancy, are also exempted. If none of those apply to your situation, book the class before you file rather than after — it's a precondition for the embassy to accept the application at all, not paperwork you can add later.
 
@@ -90,4 +90,4 @@ Marrying while already in Korea on a D-2, E-7, or other status doesn't require l
 
 If the F-6 route is a status change rather than a visa applied for from abroad, my [guide to changing visa status](/change-visa-status-korea-foreigners/) covers the 30-day deadline and fee in full. Once the visa is issued, it still needs periodic extension like any other status — see my [guide to extending your stay](/extend-stay-period-korea-visa-extension-hikorea/) for the F-6-specific **30,000 won** extension fee, half the general rate. Anyone handling foreign-issued documents as part of either filing should read my [guide to apostilles and document authentication](/apostille-documents-korea-foreigners/) first. And if this is your first time dealing with Korean immigration paperwork at all, start with [getting your ARC](/how-to-get-arc-korea/). If the marriage later ends, F-6 doesn't just vanish or carry on automatically — my [guide to F-6 status after divorce](/f6-visa-divorce-korea-foreign-spouse/) covers which of the visa's three sub-categories can keep you in Korea and which can't.
 
-The figures above came from gov.kr's own civil-service listing for marriage registration, the Act on Registration of Family Relations, the Korean embassies in London and Chicago and the consulate in Shanghai, and Korea's government-news portal on the marriage guidance program, all checked directly on November 9, 2026. Fees and processing times at your own country's Korean mission can differ from the examples above — confirm with that specific embassy or consulate before you file.
+The figures above came from gov.kr's own civil-service listing for marriage registration, the Act on Registration of Family Relations, the Korean embassies in London, Chicago, and Switzerland, and Korea's government-news portal on the marriage guidance program, rechecked directly on December 14, 2026. Two things needed fixing on this pass rather than just a re-stamp: the household-income table was previously credited to "the Korean Consulate General in Shanghai," but the page it actually comes from is the Embassy of the Republic of Korea in Switzerland — the figures themselves hadn't changed, just the attribution, and they're set by a nationwide Justice Ministry notice regardless of which mission's page republishes them. And the government-news portal link for the mandatory marriage-guidance program had gone dead — the mobile URL now returns "deleted or cannot be accessed" — so it's swapped for the same article's working desktop address. Fees and processing times at your own country's Korean mission can still differ from the examples above — confirm with that specific embassy or consulate before you file.
