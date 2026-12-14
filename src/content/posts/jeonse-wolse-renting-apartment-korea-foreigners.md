@@ -16,7 +16,7 @@ hero:
   alt: "An apartment complex in Daechi-dong, Seoul"
   credit: "kallerna, CC BY-SA 4.0, via Wikimedia Commons"
   creditUrl: "https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg"
-sourcesCheckedOn: 2026-12-07
+sourcesCheckedOn: 2026-12-14
 ---
 
 You found a nice place in Seoul, and the listing says "전세" or "월세" with a deposit that looks like a typo. Nobody warned you that renting an apartment in Korea works nothing like renting back home. Here is how jeonse and wolse work, and what to check before you hand over any money.
@@ -83,8 +83,8 @@ According to the easy law portal, do these after signing:
 You can report a change of residence at immigration, a local administrative welfare center, or through [HiKorea](https://www.hikorea.go.kr/). A fixed date can be obtained at the administrative welfare center, district court or registry office, or through the Supreme Court’s Internet Registry Office.
 
 <figure class="fig">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1920px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing a contract" loading="lazy" decoding="async" />
-  <figcaption>Photo: <a href="https://commons.wikimedia.org/w/index.php?curid=55666535" rel="nofollow noopener">Blogtrepreneur, CC BY 2.0, via Wikimedia Commons</a></figcaption>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Dongdaemun_Cheongnyangni-dong_Community_Service_Center_20130608_094443.jpg/1280px-Dongdaemun_Cheongnyangni-dong_Community_Service_Center_20130608_094443.jpg" alt="A dong community service center (주민센터) in Seoul, where you file your change of residence report" loading="lazy" decoding="async" />
+  <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Dongdaemun_Cheongnyangni-dong_Community_Service_Center_20130608_094443.jpg" rel="nofollow noopener">안우석, CC0, via Wikimedia Commons</a></figcaption>
 </figure>
 
 ## How much of your deposit is protected if the landlord goes bankrupt
