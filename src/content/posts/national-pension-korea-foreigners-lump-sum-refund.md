@@ -17,7 +17,7 @@ hero:
 keyFact:
   label: "National Pension contribution rate, 2026"
   value: "9.5% of pay, split with your employer"
-sourcesCheckedOn: 2026-11-10
+sourcesCheckedOn: 2026-12-15
 draft: false
 ---
 
