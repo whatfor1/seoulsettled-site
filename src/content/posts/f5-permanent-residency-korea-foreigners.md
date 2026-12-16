@@ -17,7 +17,7 @@ hero:
 keyFact:
   label: "General-route residency requirement"
   value: "5 years on an eligible long-term status (D-7 through E-7, or F-2)"
-sourcesCheckedOn: 2026-11-10
+sourcesCheckedOn: 2026-12-16
 draft: false
 ---
 
