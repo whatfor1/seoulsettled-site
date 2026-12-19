@@ -17,7 +17,7 @@ hero:
 keyFact:
   label: "Credit score checks"
   value: "3 free per year, by law"
-sourcesCheckedOn: 2026-11-12
+sourcesCheckedOn: 2026-12-19
 draft: false
 ---
 
@@ -75,7 +75,7 @@ If credit approval doesn't come through, several banks issue check cards built s
 
 **Your ARC has less than 6 months left on it.** Several card companies are reluctant to extend credit past a visa's expiry, since they can't be sure of collecting afterward. Renew or extend your stay first — see the [visa extension guide](/extend-stay-period-korea-visa-extension-hikorea/) — then reapply.
 
-**Your card is lost or stolen.** Call your card company's hotline immediately, not your bank. The numbers differ by company: Shinhan Card's English line is 1544-7333, Samsung Card's is 1688-8751, KB Kookmin's English/Chinese line is 1644-9993, and Lotte Card's English line is 1899-8100. BC Card, Citi, NH Nonghyup, Woori and Hana cards each have their own separate lost-card line listed on the back of the card itself — call the number printed there, since a general bank hotline usually can't freeze a card issued by a different card company.
+**Your card is lost or stolen.** Call your card company's loss-report line immediately, not your bank, and don't wait for business hours — each of these runs a 24-hour automated line that can suspend the card the moment you call: Shinhan Card at 1544-7200, Samsung Card at 1588-8900, KB Kookmin at 1588-1788, and Lotte Card at 1588-8300. If you need an actual English-speaking agent rather than the automated menu, each company also runs a foreign-language desk, but only on weekdays 9 AM–6 PM: Shinhan at 1544-7333, Samsung at 1688-8751, KB Kookmin's Global Customer Center at 1644-9993, and Lotte at 1899-8100 — useful for sorting out the aftermath, not for stopping a 2 AM fraud charge. BC Card, Citi, NH Nonghyup, Woori and Hana cards each have their own separate 24-hour lost-card line printed on the back of the card itself — call the number printed there, since a general bank hotline usually can't freeze a card issued by a different card company.
 
 **You applied through an app and it won't let you finish.** Foreign-resident identity verification on banking and card apps checks your name against your phone carrier, your ID and your bank account, character for character including spacing. A mismatch anywhere in that chain fails the whole thing — fix the spelling at whichever one is wrong, then retry. Our [guide to PASS, Kakao인증 and the financial certificate](/korea-identity-verification-pass-app-foreigners/) covers which identity system is actually running that check and what each one needs from a foreigner to pass it.
 
@@ -94,4 +94,4 @@ If credit approval doesn't come through, several banks issue check cards built s
 
 The [bank account guide](/open-bank-account-korea-foreigner/) covers the account you'll need before any of this, and the [phone number guide](/korean-phone-number-foreigners-prepaid-postpaid/) covers the Korean number that both the credit check and most card applications depend on. If an app's identity check is the thing actually blocking you, see our [identity verification guide](/korea-identity-verification-pass-app-foreigners/) for how PASS, Kakao인증 and the financial certificate each work. And if a branch visit is the part you're trying to skip entirely, see our [guide to Kakaobank and Toss Bank accounts](/kakaobank-toss-account-korea-foreigners/) for which app-only accounts don't need one — though neither issues the unsecured credit this guide is about.
 
-Sources checked November 12, 2026: the Financial Supervisory Service's Financial Guidebook as reproduced in KOTRA's Living in Korea guide, the Seoul Metropolitan Government's banking page, KCB's AllCredit consumer portal, and Korean financial press reporting on KB Kookmin Card's foreigner-specific check card. Card terms and discount figures change over time — confirm current numbers with the issuing bank before applying.
+Sources checked December 19, 2026: the Financial Supervisory Service's Financial Guidebook as reproduced in KOTRA's Living in Korea guide, the Seoul Metropolitan Government's banking page, KCB's AllCredit consumer portal, Korean financial press reporting on KB Kookmin Card's foreigner-specific check card, and each card issuer's own customer-service pages for loss-report and foreign-language line numbers and hours. Card terms and discount figures change over time — confirm current numbers with the issuing bank before applying.
