@@ -17,7 +17,7 @@ hero:
 keyFact:
   label: "Deposit ceiling to qualify as a recognized victim"
   value: "500,000,000 won, adjustable up to +200,000,000 won by regional committee"
-sourcesCheckedOn: 2026-11-12
+sourcesCheckedOn: 2026-12-20
 draft: false
 ---
 
@@ -61,7 +61,7 @@ Once the committee determines you qualify, a few concrete benefits attach to tha
 <ul class="checklist">
   <li><strong>우선매수권:</strong> the right to buy your own unit at auction for the exact price the winning bidder offered, instead of having to outbid anyone. You can also transfer that right to LH (한국토지주택공사, Korea Land and Housing Corporation) within 7 days if you'd rather it buy the unit and lease it back to you</li>
   <li><strong>공공임대 전환:</strong> if LH ends up acquiring your former unit, confirmed terms from [korea.kr](https://www.korea.kr) give you up to <strong>10 years rent-free</strong> as public housing, with an optional second 10-year term at 50-70% of market rent</li>
-  <li><strong>Auction/tax-sale deferral:</strong> up to <strong>1 year</strong>, extendable, per [easylaw.go.kr's summary of Articles 17-19](https://easylaw.go.kr) — this buys time rather than cancelling the sale outright</li>
+  <li><strong>Auction/tax-sale deferral:</strong> up to <strong>1 year</strong>, extendable, per [easylaw.go.kr's summary of Article 17](https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1972&ccfNo=2&cciNo=2&cnpClsNo=4) — this buys time rather than cancelling the sale outright</li>
   <li><strong>Local tax relief:</strong> an 취득세 (acquisition tax) exemption reported up to <strong>2,000,000 won</strong> and a multi-year 재산세 (property tax) reduction if you end up buying replacement housing — the exact reduction percentage varies by unit size and has been adjusted more than once, so confirm the current rate with your local 구청 tax division rather than relying on a fixed number here</li>
 </ul>
 
@@ -102,4 +102,4 @@ Based on the portal's own published guidance rather than a direct statute citati
 
 This sits downstream of two other guides: [jeonse vs wolse](/jeonse-wolse-renting-apartment-korea-foreigners/) for how the deposit system works in the first place, and our guide to jeonse deposit guarantee insurance for the private/public insurance route that most tenants should buy regardless of whether fraud ever becomes an issue. If LH ends up paying out anything under either track here, make sure it's going into an account you can actually access — see our [bank account guide](/open-bank-account-korea-foreigner/) — and if the whole process means registering a new address while a claim is still open, read the [15-day address-change guide](/report-address-change-korea-arc-15-days/) alongside the warning above about when *not* to re-register yet.
 
-The figures above came from the special law and its enforcement decree on law.go.kr, two separate korea.kr government releases from November 2026, easylaw.go.kr, and the jeonse.kgeop.go.kr application portal, checked directly against each source on November 12, 2026 — with the one figure I couldn't verify on an official page (the 90-day LH decision window) flagged explicitly above rather than presented as confirmed.
+The figures above came from the special law and its enforcement decree on law.go.kr, two separate korea.kr government releases from November 2026, easylaw.go.kr, and the jeonse.kgeop.go.kr application portal, re-checked directly against each source on December 20, 2026 — with the one figure I couldn't verify on an official page (the 90-day LH decision window) flagged explicitly above rather than presented as confirmed.
