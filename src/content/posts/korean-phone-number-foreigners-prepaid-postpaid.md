@@ -20,7 +20,7 @@ hero:
 keyFact:
   label: "Switch carriers, keep your number"
   value: "800 won + VAT (MNP fee)"
-sourcesCheckedOn: 2026-11-13
+sourcesCheckedOn: 2026-12-21
 draft: false
 ---
 
@@ -133,8 +133,10 @@ Prices change often, so treat the figures above as a starting point, not a quote
 
 **Assuming switching carriers is free.** The 800 won MNP fee is trivial, but an early-termination charge on a subsidized postpaid plan is not — ask before you cancel.
 
+**Porting your number twice in quick succession.** KT's own account-guide page states that once you've ported a number to a new carrier, that number is locked out of porting again for 3 months — so if you're not sure which carrier you want long-term, don't treat MNP as something you can undo next week.
+
 ## What's next on Seoul Settled
 
 Once you have a number, the next problem is getting around — see my [guide to Naver Map in English](/naver-map-english-guide-foreigners/) for when Google Maps stops giving directions. If an app is still rejecting your phone verification, my [list of Korean apps for foreigners in Seoul](/korean-apps-for-foreigners-in-seoul/) covers which ones need a local number and which don't, and my [identity verification guide](/korea-identity-verification-pass-app-foreigners/) covers PASS, Kakao인증 and the bank-issued financial certificate in more depth.
 
-The pricing above came straight from KT's and SK 7mobile's own price pages and KT's own customer-service page, re-checked November 13, 2026 — not from a comparison blog, since those go stale within months. One number I couldn't pin down anywhere official: the exact security deposit for a credit-history-free postpaid sign-up. If a store quotes you one, that figure is real and this post's absence of one isn't a reason to argue with them.
+The pricing above came straight from KT's and SK 7mobile's own price pages and KT's own customer-service page, re-checked December 21, 2026 — not from a comparison blog, since those go stale within months. One number I couldn't pin down anywhere official: the exact security deposit for a credit-history-free postpaid sign-up. If a store quotes you one, that figure is real and this post's absence of one isn't a reason to argue with them.
