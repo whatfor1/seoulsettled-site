@@ -13,7 +13,7 @@ tags:
 keyFact:
   label: "Deadline to apply for a new workplace"
   value: "1 month from when your contract ends"
-sourcesCheckedOn: 2026-11-13
+sourcesCheckedOn: 2026-12-22
 draft: false
 hero:
   src: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Hyundai_Heavy_Industries_Ulsan_Shipyard_from_Jujeon_Beacon_Mound_-_2023-07-24.jpg"
@@ -93,4 +93,4 @@ The one thing that doesn't count against either cap: changes caused by your empl
 
 A workplace change often comes bundled with other money questions. If you're leaving your old employer for good, my [severance pay guide](/korea-severance-pay-foreign-workers/) covers what you're owed after a year of service, and the [unpaid wages guide](/unpaid-wages-korea-foreign-workers/) covers what to do if your old employer owes you money outright. If the gap between jobs stretches on, [unemployment benefits](/unemployment-benefits-korea-foreign-workers/) may apply depending on why you left and how long you were insured. And if the reason you're changing workplaces is an injury, read the [industrial accident insurance guide](/workplace-injury-insurance-korea-foreign-workers/) first — a work injury doesn't just affect your health, it also pauses both deadlines in this article. If your employer ended your contract and you think it wasn't justified, the "employer fault" category above isn't your only option — see my [unfair dismissal guide](/unfair-dismissal-korea-foreign-workers/) for the separate Labor Relations Commission process that can get you reinstated or paid for the dismissal period, on top of whatever this article's workplace-change rules already give you.
 
-Every figure above comes from the Act on Employment, etc. of Foreign Workers (Article 25 and Article 29), cross-checked against the Ministry of Employment and Labor's own explainer and Korea's plain-language legal portal, checked November 13, 2026. One number I'm deliberately not giving you is a fixed "how long processing takes" estimate for the transfer permit itself — that depends on your regional immigration office's caseload, not on anything the statute fixes, so ask your Employment Center caseworker for a realistic timeline in your specific case.
+Every figure above comes from the Act on Employment, etc. of Foreign Workers (Article 25 and Article 29) and Article 21 of the Immigration Act, cross-checked against the Ministry of Employment and Labor's own explainer and Korea's plain-language legal portal, re-checked December 22, 2026. One number I'm deliberately not giving you is a fixed "how long processing takes" estimate for the transfer permit itself — that depends on your regional immigration office's caseload, not on anything the statute fixes, so ask your Employment Center caseworker for a realistic timeline in your specific case.
