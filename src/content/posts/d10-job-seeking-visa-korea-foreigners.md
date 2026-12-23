@@ -12,7 +12,7 @@ tags:
 keyFact:
   label: "Maximum D-10 stay, since October 29, 2025"
   value: "3 years total, renewed 1 year at a time"
-sourcesCheckedOn: 2026-11-14
+sourcesCheckedOn: 2026-12-23
 draft: false
 hero:
   src: "https://upload.wikimedia.org/wikipedia/commons/8/82/Korea_University_Business_School_graduation_-_036A9858_-_52721871417.jpg"
@@ -85,4 +85,4 @@ Landing a job doesn't convert your status automatically. You still need a separa
 
 Once an employer is ready to sponsor you, the [visa status change guide](/change-visa-status-korea-foreigners/) walks through the Article 24 filing in full. If you're renewing D-10 itself rather than switching categories, the [extension guide](/extend-stay-period-korea-visa-extension-hikorea/) has the complete fee schedule and processing range. Taking on paid work before your status changes runs through the same permission covered in my [freelance income tax guide](/freelance-income-tax-korea-foreigners/). And if your Alien Registration Card needs renewing somewhere in the middle of a multi-year D-10 stay, see [how to get your ARC](/how-to-get-arc-korea/) or, if you're filing in Seoul, confirm you're heading to the [new Songpa immigration office](/seoul-immigration-office-new-address-songpa/) rather than the old address.
 
-The October 2025 reform figures above came directly from the Ministry of Justice's own announcement, checked November 14, 2026. The extension fee, status-change fee, and part-time work permit fee were cross-checked against gov.kr's civil-service listings and the Immigration Control Act's enforcement rule, already verified for this site's other visa guides. The one thing I'm deliberately not giving you is an exact point-system pass score — that figure is set by periodic Ministry notice rather than the statute itself, and I couldn't trace the specific numbers circulating on third-party visa blogs back to a current primary source. Get that number from HiKorea directly rather than from any guide, including this one.
+The October 2025 reform figures above came directly from the Ministry of Justice's own announcement, re-checked December 23, 2026. The extension fee, status-change fee, and part-time work permit fee were cross-checked against gov.kr's civil-service listings and the Immigration Control Act's enforcement rule, already verified for this site's other visa guides. The one thing I'm deliberately not giving you is an exact point-system pass score — that figure is set by periodic Ministry notice rather than the statute itself, and I couldn't trace the specific numbers circulating on third-party visa blogs back to a current primary source. Get that number from HiKorea directly rather than from any guide, including this one.
