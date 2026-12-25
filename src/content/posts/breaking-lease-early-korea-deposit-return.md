@@ -50,7 +50,7 @@ In practice, landlords usually agree, but on their terms: find a replacement ten
 
 If they refuse to release you from the original term at all, there's no court shortcut around that — you're locked into paying rent until the term ends or until implied renewal kicks in on its own, whichever comes first.
 
-Seoul's commission ceiling itself is set by [the Seoul Metropolitan Government's housing brokerage fee ordinance](https://www.ddm.go.kr/www/contents.do?key=988) on a sliding scale by deposit size: **0.3%** on a jeonse deposit from 100,000,000 won up to under 600,000,000 won, and **0.4%** from 600,000,000 won up to under 1,200,000,000 won. A 500,000,000 won jeonse deposit tops out at a 1,500,000 won commission ceiling — that's the maximum an agent can legally charge, not a fixed fee, and it's negotiable downward from there.
+Seoul's commission ceiling itself is set by [the Seoul Metropolitan Government's housing brokerage fee ordinance](https://www.ddm.go.kr/www/contents.do?key=988) on a sliding scale by deposit size: **0.3%** on a jeonse deposit from 100,000,000 won up to under 600,000,000 won, and **0.4%** from 600,000,000 won up to under 1,200,000,000 won. A 500,000,000 won jeonse deposit tops out at a 1,500,000 won commission ceiling — that's the maximum an agent can legally charge, not a fixed fee, and it's negotiable downward from there. See our [full guide to real estate agent fees in Korea](/real-estate-agent-commission-fee-korea-foreigners/) for every price band, the wolse conversion formula, and what to do if an agent asks for more than the cap.
 
 <ul class="checklist">
   <li>Confirm which situation you're in — still inside the original 2-year term, or already past the renewal deadline into implied renewal</li>

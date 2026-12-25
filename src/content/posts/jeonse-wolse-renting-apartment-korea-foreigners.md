@@ -60,7 +60,7 @@ The same portal, citing the [HUG Safe Lump-sum Deposit Lease Portal](https://www
 
 - Check whether the landlord has overdue national or local taxes.
 
-- Confirm that the realtor is licensed.
+- Confirm that the realtor is licensed. Their commission is also capped by law, not whatever they ask for — see our [guide to real estate agent fees in Korea](/real-estate-agent-commission-fee-korea-foreigners/) for the actual rate table.
 
 - Write any verbal promises into the special terms section of the contract.
 
