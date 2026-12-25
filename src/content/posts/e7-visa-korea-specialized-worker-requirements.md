@@ -18,7 +18,7 @@ hero:
 keyFact:
   label: "2026 minimum salary for E-7-1 professional occupations"
   value: "31,120,000 won a year"
-sourcesCheckedOn: 2026-11-15
+sourcesCheckedOn: 2026-12-25
 draft: false
 ---
 
@@ -105,4 +105,4 @@ The Korean-language bar is TOPIK level 2, Social Integration Program (KIIP) stag
 
 If you're the one being sponsored and your paperwork is otherwise ready, the [ARC guide](/how-to-get-arc-korea/) covers the registration step that follows approval. Once you're working under E-7, the rules for changing employers mid-contract run on a similar notification-vs-approval split to [E-9 workers changing workplace](/e9-visa-change-workplace-korea-foreign-workers/), and if the job ends through no fault of your own, our [unemployment benefits guide](/unemployment-benefits-korea-foreign-workers/) covers what you can claim before you have to decide on D-10. If unpaid wages are part of why the job ended, see our [unpaid wages guide](/unpaid-wages-korea-foreign-workers/) for that separate claim.
 
-Every figure above — the salary floors, the fee table, the 90-day registration deadline, the 15-day workplace-change notice window, and the E-7-4 scoring rules — came from the Ministry of Justice's own E-7/E-7-4 guide portal, checked against its November 2026 baseline update. Two things this guide deliberately left vague rather than guess: the exact processing time for a given application, which the ministry itself calls undetermined and ties to document completeness and quota availability rather than a fixed clock, and the full 94-occupation list, which runs to specific five-digit job-classification codes best checked against your actual job title on the portal itself rather than summarized here.
+Every figure above — the salary floors, the fee table, the 90-day registration deadline, the 15-day workplace-change notice window, and the E-7-4 scoring rules — came from the Ministry of Justice's own E-7/E-7-4 guide portal and its wage-standard announcement, 법무부 공고 제2025-406호, which sets the four tier floors for February 1 through December 31, 2026. Re-checked December 25, 2026: the salary floors, the 2026 minimum wage, and the E-7-4 language grace period (through December 31, 2026, with a first-extension checkpoint around 2 years after conversion) all still hold. Two things this guide deliberately left vague rather than guess: the exact processing time for a given application, which the ministry itself calls undetermined and ties to document completeness and quota availability rather than a fixed clock, and the full 94-occupation list, which runs to specific five-digit job-classification codes best checked against your actual job title on the portal itself rather than summarized here.
