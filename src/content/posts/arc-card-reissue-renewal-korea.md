@@ -18,7 +18,7 @@ hero:
 keyFact:
   label: "To apply after loss, damage, or an info change"
   value: "14 days"
-sourcesCheckedOn: 2026-11-16
+sourcesCheckedOn: 2026-12-26
 draft: false
 ---
 
@@ -86,11 +86,13 @@ If you need to prove your registration status while you're waiting — for a ban
 
 The same document list and 35,000 KRW fee above apply to a 10-year renewal. Several visa-consultancy guides suggest applying within 6 months of your card's printed expiry date, though I couldn't trace that specific lead time back to the statute itself — the law only requires reissuance "before expiration," without naming how early you're allowed to file. Treat 6 months out as a safe planning window, and confirm your own office's rules on [HiKorea](https://www.hikorea.go.kr/resv/ResvIntroR.pt?locale=en) or by calling 1345.
 
+Missing this particular deadline has a real, published number attached, unlike the 14-day one above: [Article 100, paragraph 1 of the Immigration Act](https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95) sets a fine of **up to 2,000,000 won** for anyone who violates Article 33, paragraph 4 — reissuing a 영주증 after its 10-year validity has already run out.
+
 ## When it goes wrong
 
 **If you're past the deadline.** Go to your immigration office as soon as you realize it, rather than waiting for a better moment. A late reissuance is still better than an ARC that doesn't match your current passport or photo, and whatever fine applies for being late is smaller than the trouble an expired card causes when a bank or landlord asks to see it.
 
-**If your F-5 card's 10-year date has already passed.** Your permanent status doesn't lapse, but don't treat that as a reason to delay — the card itself is what every bank, phone carrier, and landlord actually checks, and an expired one stops working as ID the moment the printed date passes.
+**If your F-5 card's 10-year date has already passed.** Your permanent status doesn't lapse, but don't treat that as a reason to delay — the card itself is what every bank, phone carrier, and landlord actually checks, and an expired one stops working as ID the moment the printed date passes. On top of that, you're now exposed to the up-to-2,000,000-won fine under Article 100, so the cost of waiting another week is higher than it looks.
 
 **If your application is rejected for a missing document.** The office can turn away an incomplete application the same way it can for a first-time registration — bring a photocopy of your passport page and lease as backup, and if your card was damaged rather than lost, don't leave the damaged card at home; you need to hand it over.
 
@@ -112,4 +114,4 @@ The same document list and 35,000 KRW fee above apply to a 10-year renewal. Seve
 
 Once your replacement card is in hand, the things it unlocks are the same as a first-time ARC: a [Korean bank account](/open-bank-account-korea-foreigner/), a [phone plan](/korean-phone-number-foreigners-prepaid-postpaid/), and a lease. If the reason your card needs updating is a move, check my [15-day address change guide](/report-address-change-korea-arc-15-days/) next — that filing and a reissuance sometimes happen in the same visit. And if your office visit is in Seoul, confirm you're heading to the [new Songpa office](/seoul-immigration-office-new-address-songpa/), not the old Mok-dong building.
 
-The fee, the document list, and the 10-year figure above came from the Ministry of Justice's own service listing and the Immigration Act text, re-checked November 16, 2026. The one number I left out on purpose is the fine for missing the 14-day deadline — the sources I checked don't agree on it, so call 1345 for the real figure instead of trusting a round number from any blog, including this one.
+The fee, the document list, the 10-year figure, and the 2,000,000-won fine for missing it above came from the Ministry of Justice's own service listing and the Immigration Act text, re-checked December 26, 2026. The one number I still leave out on purpose is the fine for missing the shorter 14-day deadline — that's a separate violation from the 10-year one, and the sources I checked don't agree on its amount, so call 1345 for the real figure instead of trusting a round number from any blog, including this one.
