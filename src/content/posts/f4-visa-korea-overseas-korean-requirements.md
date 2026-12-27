@@ -17,7 +17,7 @@ hero:
 keyFact:
   label: "restricted occupations on F-4 as of the 2026-02-12 notice"
   value: "37 jobs"
-sourcesCheckedOn: 2026-11-16
+sourcesCheckedOn: 2026-12-27
 draft: false
 ---
 
@@ -73,6 +73,8 @@ If you change your registered address after you've already filed your domestic r
 
 One conflicting claim worth flagging for anyone who's seen it elsewhere: some secondary sources describe a 2023 amendment that supposedly stretched this to 30 days. Checking the law's own amendment history directly turns up no such change — the only 2023 amendment (Law No. 19434, effective June 2023) added a legal basis for mobile versions of the residence card, nothing about the reporting deadline. Treat any "30 days" claim you see elsewhere as wrong until a dated primary source backs it up; 14 days is what's currently in force.
 
+Unlike the registration deadline above, this one carries a published penalty: [Article 17, paragraph 1 of the Act](https://casenote.kr/%EB%B2%95%EB%A0%B9/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC%EC%9D%98_%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B3%BC_%EB%B2%95%EC%A0%81_%EC%A7%80%EC%9C%84%EC%97%90_%EA%B4%80%ED%95%9C_%EB%B2%95%EB%A5%A0/%EC%A0%9C17%EC%A1%B0) sets a fine of **up to 2,000,000 won** for failing to report a domestic residence move within the 14-day window.
+
 <figure class="fig">
   <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/%EA%B5%AC%EC%9B%941%EB%8F%99_%EC%A3%BC%EB%AF%BC%EC%84%BC%ED%84%B0.jpg" alt="A dong community center (주민센터) in Incheon, the kind of local office that can now take address-change filings" loading="lazy" decoding="async" />
   <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:%EA%B5%AC%EC%9B%941%EB%8F%99_%EC%A3%BC%EB%AF%BC%EC%84%BC%ED%84%B0.jpg" rel="nofollow noopener">메이, CC BY-SA 1.0, via Wikimedia Commons</a></figcaption>
@@ -98,6 +100,8 @@ File the extension before your current 3-year period runs out. The fee differs b
 
 **Your card was lost or the information on it changed.** Reissuance uses the same 35,000 won fee and in-person process as initial issuance — there's no separate "replacement" fee schedule.
 
+**You moved and missed the 14-day report.** This is the one deadline on this page with a fine actually written into the statute: up to 2,000,000 won under Article 17(1). File the move report as soon as you catch the miss — there's no grace period built into the law, and the fine applies per the statute regardless of how long you were late.
+
 ## What's next on Seoul Settled
 
 If you're on F-4 and planning to stay long-term, 2+ years of continuous residence opens a path to F-5 permanent residency, covered in our [F-5 guide](/f5-permanent-residency-korea-foreigners/). F-4 holders enrolling in national health insurance get a documented discount on their own, detailed in our [health insurance guide](/korea-national-health-insurance-foreigners-cost/), and those in paid work can voluntarily join employment insurance, covered in our [unemployment benefits guide](/unemployment-benefits-korea-foreign-workers/). If you ever need to leave and re-enter during your stay, check our [re-entry permit guide](/re-entry-permit-korea-exemption-foreigners/) for which visa categories still need one. And if you were born with both Korean and foreign nationality rather than acquiring F-4-eligible status after losing Korean nationality, don't assume this guide applies to you at all — F-4 only goes to people who are *not* Korean nationals, and a dual national male still has military-service obligations under a completely different set of deadlines; see our [military service and dual citizenship guide](/korea-military-service-dual-citizens-overseas-koreans/) before you file anything.
@@ -105,9 +109,10 @@ If you're on F-4 and planning to stay long-term, 2+ years of continuous residenc
 ## Sources
 
 - [Act on Immigration and Legal Status of Overseas Koreans, Article 6 — casenote.kr mirror](https://casenote.kr/%EB%B2%95%EB%A0%B9/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC%EC%9D%98_%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B3%BC_%EB%B2%95%EC%A0%81_%EC%A7%80%EC%9C%84%EC%97%90_%EA%B4%80%ED%95%9C_%EB%B2%95%EB%A5%A0/%EC%A0%9C6%EC%A1%B0)
+- [Act on Immigration and Legal Status of Overseas Koreans, Article 17 (fines) — casenote.kr mirror](https://casenote.kr/%EB%B2%95%EB%A0%B9/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC%EC%9D%98_%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B3%BC_%EB%B2%95%EC%A0%81_%EC%A7%80%EC%9C%84%EC%97%90_%EA%B4%80%ED%95%9C_%EB%B2%95%EB%A5%A0/%EC%A0%9C17%EC%A1%B0)
 - [Amendment history, same Act — law.go.kr](https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001999)
 - [법무부고시 제2026-65호, restricted-occupation notice (PDF) — immigration.go.kr](https://www.immigration.go.kr/bbs/moj/184/492760/download.do)
 - [국내거소신고 fee and processing time — gov.kr civil service listing](https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=12700000090)
 - [F-4 stay-extension fee and processing time — gov.kr civil service listing](https://www.gov.kr/portal/service/serviceInfo/PTR000050526)
 
-Every figure above — the 3-year validity period, the 37-job restriction count, the 90-day and 14-day deadlines, and both fee schedules — was checked directly against the primary sources listed, not summarized from a secondary blog. The late-registration fine amount is the one number we couldn't verify against an official table and deliberately left out rather than guess; call 1345 for that specific figure.
+Every figure above — the 3-year validity period, the 37-job restriction count, the 90-day and 14-day deadlines, both fee schedules, and the 2,000,000-won late-move fine — was checked directly against the primary sources listed, re-confirmed December 27, 2026, not summarized from a secondary blog. The late-*registration* fine amount (missing the 90-day window itself, a separate violation from the 14-day move report) is the one number we still couldn't verify against an official table and deliberately left out rather than guess; call 1345 for that specific figure.
