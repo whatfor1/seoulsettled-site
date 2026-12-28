@@ -16,8 +16,8 @@ hero:
   creditUrl: "https://commons.wikimedia.org/wiki/File:KAIST-Lecture_Hall-01.jpg"
 keyFact:
   label: "points needed to qualify"
-  value: "80 out of 125"
-sourcesCheckedOn: 2026-11-17
+  value: "80 points minimum"
+sourcesCheckedOn: 2026-12-28
 draft: false
 ---
 
@@ -43,20 +43,18 @@ Before your points get calculated, your current status has to be on the eligible
 
 If your current status isn't on that list — most commonly E-7 holders, who already have their own direct route to F-5 permanent residency instead — F-2-7 isn't the path for you, and applying anyway just wastes a review cycle.
 
-## The score: five categories, one deduction, 125 points total
+## The score: what the category weights actually are is contested
 
-According to the points breakdown published by Korean labor-law and visa-consultancy firms who've summarized the notice (the law.go.kr page for 법무부고시 제2025-408호 only serves navigation and metadata when fetched directly — the scoring table itself sits in an attachment that doesn't render as text), the categories and their maximum points are:
+The one number every source this guide checked agrees on is the pass line: **80 points or more**. The category breakdown underneath that line is where sources genuinely conflict, and a December 2026 re-check turned up a sharper version of that conflict than this guide originally reported. The law.go.kr page for 법무부고시 제2025-408호 only serves navigation and metadata when fetched directly — the scoring table itself sits in an attachment that doesn't render as readable text, so there is no way to settle this against the primary source directly.
+
+Two different structures show up across current consultancy summaries and visa-calculator tools:
 
 <ul class="checklist">
-  <li>Age — up to 25 points</li>
-  <li>Education — up to 35 points</li>
-  <li>Korean language ability — up to 20 points</li>
-  <li>Current income — up to 10 points</li>
-  <li>Bonus points (career, social contribution, and similar factors) — up to 35 points</li>
-  <li>Deduction — up to −5 points</li>
+  <li>An older-looking breakdown: Age up to 25, Education up to 35, Korean ability up to 20, current income up to 10, bonus points up to 35, deduction up to −5 — a 125-point maximum.</li>
+  <li>A newer-looking breakdown: Age, education, Korean ability, and income combined and capped at 130 points total (with income itself weighted far higher in this version), plus bonus points up to 40, minus a deduction of up to −70 — a 170-point maximum.</li>
 </ul>
 
-That adds up to a possible 125 points, and the pass line sits at **80 points or more**. Three independent sources — a licensed labor attorney's published breakdown, and two separate visa-consultancy summaries — agree on this 125-point structure and the 80-point threshold. One earlier search result this guide checked and discarded claimed a 170-point scale instead; that number doesn't match any of the corroborated sources and most likely confuses F-2-7 with Korea's separate points-based F-5 permanent-residency track, which runs its own, unrelated scoring system. Where this guide can't independently confirm the exact point value for your specific age bracket, income tier, or bonus-point category — because no primary government page renders those brackets as readable text — the honest answer is to run your own numbers through HiKorea's status-by-status manual at [hikorea.go.kr](https://www.hikorea.go.kr) or call **1345** before you file, rather than estimate from a secondhand table.
+One of the sources describing the second structure explicitly states that the first, 125-point structure is a pre-revision version that's "since been revised" — but that claim itself comes from a secondary summary, not from the notice text, so this guide isn't treating it as confirmed either. Both structures keep the same 80-point pass line, which is why that's the only number above stated as fact. For the category weights, the honest move is to run your own numbers through HiKorea's status-by-status manual at [hikorea.go.kr](https://www.hikorea.go.kr) or call **1345** before you file, rather than build a plan around either secondhand table, including the ones in this guide.
 
 ## What it costs and how long it takes
 
@@ -107,4 +105,4 @@ Once you're approved for F-2-7 and spend 3 years on that status, you become elig
 
 If F-2-7 isn't your route — your current status isn't on the eligible list, or you'd rather wait out the general timeline — the F-5 permanent residency guide linked above covers the other eighteen routes, including the general 5-year path.
 
-The notice number, effective date, and the two gov.kr-confirmed fees above came from a direct check of law.go.kr's administrative-rule registry and gov.kr's civil-service listings on November 17, 2026. The point-category structure and document list came from cross-checking three independent professional summaries of the same notice, since the scoring table itself isn't readable text on any government page this guide could access — that gap, and the specific numbers it means this guide won't print, are flagged above rather than filled in with a guess.
+The notice number, effective date, status-change fee, ARC fee, and KIIP hours above were re-checked directly against law.go.kr's administrative-rule registry and gov.kr's civil-service listings on December 28, 2026, and all matched this guide's original figures exactly. The point-category structure is the one exception: that re-check surfaced a second, more recent cluster of consultancy summaries and calculator tools describing a materially different breakdown than this guide originally printed, and since the scoring table itself still isn't readable text on any government page this guide could access, there was no way to settle which one is current against the primary source. Rather than keep asserting the older figure as fact, or swap in the newer one on a guess, this guide now prints both and says so plainly — confirm your own score at HiKorea or 1345 before you rely on either.
