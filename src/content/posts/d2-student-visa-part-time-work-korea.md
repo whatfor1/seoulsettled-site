@@ -17,7 +17,7 @@ hero:
 keyFact:
   label: "Part-time work permit application fee"
   value: "면제 — no fee, processed within 14 days (often around 3)"
-sourcesCheckedOn: 2026-11-18
+sourcesCheckedOn: 2026-12-30
 draft: false
 ---
 
@@ -25,7 +25,7 @@ Being enrolled on a D-2 (degree) or D-4 (language program) visa doesn't give you
 
 ## The permit sits on top of your student status, not inside it
 
-[Article 20 of the Immigration Control Act](https://www.law.go.kr/LSW/lsLawLinkInfo.do?lsJoLnkSeq=1000822779&chrClsCd=010202) requires anyone doing anything outside what their current status covers to get a 체류자격 외 활동허가 — permission for activity outside status — first. D-2 and D-4 status covers study, not employment, so a part-time job needs this permission regardless of how few hours it is or how informal the employer is about it.
+[Article 20 of the Immigration Control Act](https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%A0%9C20%EC%A1%B0) requires anyone doing anything outside what their current status covers to get a 체류자격 외 활동허가 — permission for activity outside status — first. D-2 and D-4 status covers study, not employment, so a part-time job needs this permission regardless of how few hours it is or how informal the employer is about it.
 
 [The gov.kr civil-service listing for this specific permit](https://www.gov.kr/portal/service/serviceInfo/PTR000050524) confirms the application fee is **면제** — exempted, no charge — and states processing time as **14일 이내**, within 14 days, though it typically clears faster than that in practice. That's unusually fast for an immigration filing — the status-change and residency applications our other guides cover often run 3 weeks to 3 months, not a fixed 14-day window. The legal basis is [Article 29 of the Immigration Control Act's Enforcement Regulations](https://www.gov.kr/portal/service/serviceInfo/PTR000050524), and the one document gov.kr specifies beyond the standard application form is an 외국인 유학생 시간제 취업 추천서 — a part-time work recommendation letter — submitted as a JPG file no larger than 450KB. That file-size cap matters more than it sounds: a phone photo of a signed recommendation letter often exceeds it, and a rejected upload resets your submission.
 
@@ -78,4 +78,4 @@ Getting approved the first time isn't the only academic bar. gov.kr's listing st
 
 If you're past the degree and weighing what comes after graduation, our [D-10 job-seeking visa guide](/d10-job-seeking-visa-korea-foreigners/) covers the status that lets you stay in Korea to look for work once your D-2 program ends. If a job offer turns into sponsorship, [changing status](/change-visa-status-korea-foreigners/) and eventually the [E-7 specialized-worker visa](/e7-visa-korea-specialized-worker-requirements/) are the usual next steps, and if you pick up freelance or tutoring income on top of a part-time job, our [freelance income tax guide](/freelance-income-tax-korea-foreigners/) covers the separate filing that requires.
 
-The fee, processing time, permit duration, renewal-denial thresholds, and document specification above came from a direct check of gov.kr's civil-service listing on November 18, 2026. The weekly-hour bracket table is the one piece this guide deliberately doesn't print, because the two detailed breakdowns available weren't readable on a primary government page and didn't agree with each other — that gap belongs with HiKorea or 1345, not a guessed number here.
+The fee, processing time, permit duration, renewal-denial thresholds, and document specification above were re-checked directly against gov.kr's civil-service listing on December 30, 2026, and all matched this guide's original figures exactly. The one fix from that re-check: the Article 20 citation above previously linked to a law.go.kr URL that actually resolved to Article 24 (체류자격 변경허가, change of status) rather than Article 20 (체류자격 외 활동허가, activity outside status) — the article text quoted in this guide was always the correct one, only the link target was wrong, and it's now fixed to point at Article 20 directly. The weekly-hour bracket table is still the one piece this guide deliberately doesn't print, because the two detailed breakdowns available weren't readable on a primary government page and didn't agree with each other — that gap belongs with HiKorea or 1345, not a guessed number here.
