@@ -16,8 +16,8 @@ hero:
   creditUrl: "https://commons.wikimedia.org/wiki/File:Jeju_Olle.JPG"
 keyFact:
   label: "countries with a Korea working holiday deal"
-  value: "30 — the US isn't one of them"
-sourcesCheckedOn: 2026-11-20
+  value: "29 — the US isn't one of them"
+sourcesCheckedOn: 2027-01-02
 draft: false
 ---
 
@@ -25,7 +25,7 @@ Most of our visa guides — [E-2](/e2-visa-korea-english-teacher-requirements/),
 
 ## Who actually qualifies
 
-H-1 only exists because Korea has signed a bilateral working holiday agreement with a specific country or region — there's no general "working holiday visa" open to any nationality. [The Working Holiday Info Center run by Korea's Overseas Koreans Agency](https://whic.mofa.go.kr/whic/nation/info.jsp) lists the full partner roster: Andorra, Argentina, Australia, Austria, Belgium, Brazil, Canada, Chile, Czech Republic, Denmark, France, Germany, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Latvia, Luxembourg, the Netherlands, New Zealand, Poland, Portugal, Spain, Sweden, Taiwan, and the United Kingdom (listed under its own Youth Mobility Scheme, or YMS) — **30 countries and regions in total.**
+H-1 only exists because Korea has signed a bilateral working holiday agreement with a specific country or region — there's no general "working holiday visa" open to any nationality. [The Working Holiday Info Center run by Korea's Overseas Koreans Agency](https://whic.mofa.go.kr/whic/nation/info.jsp) lists the full partner roster: Andorra, Argentina, Australia, Austria, Belgium, Brazil, Canada, Chile, Czech Republic, Denmark, Finland, France, Germany, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Latvia, Luxembourg, the Netherlands, New Zealand, Poland, Portugal, Spain, Sweden, Taiwan, and the United Kingdom (listed under its own Youth Mobility Scheme, or YMS) — **29 countries and regions as of this check.** Finland is the newest addition; its specific age, fee, and quota terms hadn't made it into the info center's detailed per-country notice (a PDF dated August 2026) as of this check, so confirm those directly with the info center or the Korean embassy in Helsinki rather than assuming they'll match a similar-looking country on the list below.
 
 **The United States is not on that list.** There's no H-1 working holiday pathway for US passport holders at all — a point worth stating plainly, since this site's audience includes a lot of American readers who may assume every major country has one.
 
@@ -47,11 +47,11 @@ Several countries also carry an annual quota on the same notice — Canada's is 
 
 ## What it costs and how long you can stay
 
-There's no single H-1 fee or duration either — both are set per bilateral agreement. Two confirmed examples from the same info center, to show the actual range rather than a guess:
+There's no single H-1 fee or duration either — both are set per bilateral agreement. Two confirmed examples from [the same info center's country-by-country notice](https://whic.mofa.go.kr/board.do?action=view&boardConfigNo=35&boardNo=17013&menuNo=100) (a PDF attachment dated August 2026), to show the actual range rather than a guess:
 
 <ul class="checklist">
-  <li>Canada: visa fee <strong>CAD 279.75</strong> plus CAD 85 for biometrics, stay of up to 2 years per entry, with up to two separate stays allowed (4 years total lifetime cap)</li>
-  <li>Czech Republic: visa fee roughly <strong>2,500 CZK</strong> (about 180,000 KRW at typical exchange rates), maximum stay around 12 months, quota of 300 on a first-come, first-served basis</li>
+  <li>Canada: visa fee <strong>CAD $121.50</strong>, paid in cash, with no stated limit on the working-holiday employment period (language study is capped at 6 months), a quoted processing time of about 7–10 business days, a bank statement showing roughly <strong>CAD $3,400</strong> for the first 3 months, and travel health insurance with at least <strong>40,000,000 KRW</strong> in coverage</li>
+  <li>Czech Republic: visa fee <strong>US$90</strong>, paid in cash, work capped at roughly 25 hours a week, a quoted standard processing time of about 2 weeks, an annual quota of 300, a return ticket (or at least <strong>US$1,200</strong> set aside for one), a bank statement showing at least <strong>US$6,000</strong>, and travel health insurance with at least <strong>€60,000</strong> in coverage</li>
 </ul>
 
 If you're applying from Japan, [the Korean Consulate-General in Osaka's own H-1 page](https://overseas.mofa.go.kr/jp-osaka-ko/brd/m_20923/view.do?seq=1320927) gives a useful template for what the paperwork looks like even if your country's exact numbers differ: application form, a passport valid 6 months or more, a photo, a round-trip air ticket or booking made within 3 months of applying, a bank statement showing enough funds for a 3-month stay (300,000 JPY on that specific page), a travel plan, and a school enrollment or graduation certificate. Expect something broadly similar — form, funds, itinerary, education proof — whichever country you're applying from, but confirm your own country's exact figures and document list with your nearest Korean consulate rather than assuming Canada's or Japan's numbers apply to you.
@@ -103,4 +103,4 @@ A housing contract document is also one of the items the same page lists for For
 
 Once your H-1 is approved and you've landed, the [ARC guide](/how-to-get-arc-korea/) walks through the 90-day registration deadline and what to bring. If you're staying long enough to need healthcare coverage, see the [health insurance guide](/korea-national-health-insurance-foreigners-cost/) for the 6-month enrollment rule, and if you move apartments mid-stay, the [address change guide](/report-address-change-korea-arc-15-days/) covers the 15-day report. If you end up wanting to open a Korean bank account for any work income, see our [bank account guide](/open-bank-account-korea-foreigner/) for what branches actually ask for.
 
-The 30-country partner list, the per-country age and quota table, the Canada and Czech Republic fee and duration figures, and the prohibited-work categories above all came from direct checks of the Working Holiday Info Center's own pages and a Korean consulate's published H-1 guidance, done on November 20, 2026. One thing this guide deliberately didn't do: pin a single universal age limit, fee, or legal article number for the prohibited-work rule, since the source material itself doesn't support one — confirm your own country's terms with the info center or your nearest consulate rather than averaging the examples above.
+The partner-country list, the per-country age and quota table, the Canada and Czech Republic fee and duration figures, and the prohibited-work categories above were rechecked directly against the Working Holiday Info Center's own pages and PDF notice and a Korean consulate's published H-1 guidance on January 2, 2027. That recheck caught and corrected three things from an earlier pass: the partner count had drifted to 29 (Finland joined the list since this post was first written, though its specific age/fee/quota terms weren't yet in the official per-country notice as of this check), and both the Canada and Czech Republic fee figures in an earlier version of this post were wrong and have been replaced with the amounts on the current official notice. One thing this guide deliberately didn't do: pin a single universal age limit, fee, or legal article number for the prohibited-work rule, since the source material itself doesn't support one — confirm your own country's terms with the info center or your nearest consulate rather than averaging the examples above.
